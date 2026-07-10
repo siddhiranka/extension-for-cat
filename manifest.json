@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Catify",
+  "version": "1.0",
+  "description": "Replace every image on the currently open webpage with random cat images.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Catify"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}

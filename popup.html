@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catify</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="logo">🐱</div>
+      <h1>Catify</h1>
+    </div>
+    <div class="actions">
+      <button id="btn-replace" class="btn primary">Replace Images</button>
+      <button id="btn-restore" class="btn secondary">Restore Images</button>
+    </div>
+    <div class="status-container">
+      <div id="loading" class="hidden">
+        <div class="spinner"></div>
+        <p>Fetching cats...</p>
+      </div>
+      <p id="status-message"></p>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
